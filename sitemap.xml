@@ -4,7 +4,7 @@
 
     <url>
         <loc>https://cordiste-62.com/</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -47,13 +47,30 @@
             <image:title>soudure a l arc 62 Pas-de-Calais</image:title>
             <image:caption>Soudure a l arc et maintenance d eoliennes en hauteur dans le 62</image:caption>
         </image:image>
+        <image:image>
+            <image:loc>https://cordiste-62.com/deneigement-toiture-62.webp</image:loc>
+            <image:title>déneigement de toiture 62 Pas-de-Calais</image:title>
+            <image:caption>Déneigement de toitures et retrait de glace par nos cordistes dans le Pas-de-Calais</image:caption>
+        </image:image>
     </url>
 
     <url>
         <loc>https://cordiste-62.com/entreprise-de-cordiste-62.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://cordiste-62.com/deneigement-toiture-62.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://cordiste-62.com/deneigement-toiture-62.webp</image:loc>
+            <image:title>déneigement de toiture 62 Pas-de-Calais</image:title>
+            <image:caption>Retrait de neige et de glace par cordistes sur toits plats, terrasses et bâtiments industriels du Pas-de-Calais</image:caption>
+        </image:image>
     </url>
 
     <url>
@@ -166,7 +183,7 @@
 
     <url>
         <loc>https://cordiste-62.com/urgence-cordiste-62.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -183,32 +200,25 @@
         <priority>0.7</priority>
     </url>
 
-    <url>
-        <loc>https://cordiste-62.com/mentions-legales.html</loc>
-        <lastmod>2026-11-26</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
-    </url>
-
-    <url><loc>https://cordiste-62.com/cordiste-calais.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-boulogne-sur-mer.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-arras.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-lens.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-lievin.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-bethune.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-bruay-la-buissiere.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-henin-beaumont.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-saint-omer.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-carvin.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-berck.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-le-touquet-paris-plage.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-etaples.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-outreau.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-wimereux.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-bully-les-mines.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-auchel.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-avion.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-noeux-les-mines.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://cordiste-62.com/cordiste-marck.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-calais.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-boulogne-sur-mer.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-arras.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-lens.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-lievin.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-bethune.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-bruay-la-buissiere.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-henin-beaumont.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-saint-omer.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-carvin.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-berck.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-le-touquet-paris-plage.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-etaples.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-outreau.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-wimereux.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-bully-les-mines.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-auchel.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-avion.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-noeux-les-mines.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://cordiste-62.com/cordiste-marck.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 </urlset>
